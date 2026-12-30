@@ -1,6 +1,5 @@
 ---
 title: "SURA YA TANO MAENDELEO YA KAZI YA UALIMU"
-title_in_english: "Chapter 5. Progress as a Teacher"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 4. Work as a Teacher](chapter_04.md) | [Contents](README.md) | [Chapter 6. Progress as a Clerk →](chapter_06.md)
+[← SURA YA NNE KAZI YA UALIMU](chapter_04.md) | [Contents](README.md) | [SURA YA SITA MAENDELEO YA KAZI YA UKARANI →](chapter_06.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772221
 
@@ -45,4 +44,4 @@ Baada ya kuacha kazi hiyo na kupona ugonjwa wa macho, Mabwana wa Misioni walinid
 
 ---
 
-[← Chapter 4. Work as a Teacher](chapter_04.md) | [Contents](README.md) | [Chapter 6. Progress as a Clerk →](chapter_06.md)
+[← SURA YA NNE KAZI YA UALIMU](chapter_04.md) | [Contents](README.md) | [SURA YA SITA MAENDELEO YA KAZI YA UKARANI →](chapter_06.md)

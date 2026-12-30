@@ -1,6 +1,5 @@
 ---
 title: "MAISHA NI KUGHARIMIA"
-title_in_english: "Introduction by the Author (Utangulizi)"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Foreword by Charles M. Mnyampala (Dibaji)](dibaji.md) | [Contents](README.md) | [Chapter 1. My Childhood →](chapter_01.md)
+[← DIBAJI](dibaji.md) | [Contents](README.md) | [SURA YA KWANZA UTOTO WANGU →](chapter_01.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772207
 
@@ -49,4 +48,4 @@ Basi usishindwe. Jaribu jaribu tu mpaka uone mwisho wake. Nani ashikae mundu na 
 
 ---
 
-[← Foreword by Charles M. Mnyampala (Dibaji)](dibaji.md) | [Contents](README.md) | [Chapter 1. My Childhood →](chapter_01.md)
+[← DIBAJI](dibaji.md) | [Contents](README.md) | [SURA YA KWANZA UTOTO WANGU →](chapter_01.md)

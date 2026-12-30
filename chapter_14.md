@@ -1,6 +1,5 @@
 ---
 title: "SURA YA KUMI NA NNE KAZI UGENINI, NA KURUDI DODOMA"
-title_in_english: "Chapter 14. Work Away from Home, and Return to Dodoma"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 13. Regrets Come Later](chapter_13.md) | [Contents](README.md) | [Chapter 15. Clerk in the Water Development Department, Dodoma →](chapter_15.md)
+[← SURA YA KUMI NA TATU MAJUTO HUJA NYUMA](chapter_13.md) | [Contents](README.md) | [SURA YA KUMI NA TANO KARANI KATIKA IDARA YA WATER DEVELOPMENT DODOMA →](chapter_15.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772239
 
@@ -49,4 +48,4 @@ Baada ya hii niliyopata toka Antoniou Sisal Estates Ltd. ikawa nimepewa tena nyi
 
 ---
 
-[← Chapter 13. Regrets Come Later](chapter_13.md) | [Contents](README.md) | [Chapter 15. Clerk in the Water Development Department, Dodoma →](chapter_15.md)
+[← SURA YA KUMI NA TATU MAJUTO HUJA NYUMA](chapter_13.md) | [Contents](README.md) | [SURA YA KUMI NA TANO KARANI KATIKA IDARA YA WATER DEVELOPMENT DODOMA →](chapter_15.md)

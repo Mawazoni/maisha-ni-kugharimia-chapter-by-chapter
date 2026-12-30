@@ -1,6 +1,5 @@
 ---
 title: "SURA YA TISA MAKAO YA NYUMBANI – KAZI YA STOO NA NDOROBO"
-title_in_english: "Chapter 9. The Famine Store and the Tsetse Clearing"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 8. Work in Manyoni and Its End](chapter_08.md) | [Contents](README.md) | [Chapter 10. Clerk at Pauling & Co. in Kongwa, and Return to Dodoma →](chapter_10.md)
+[← SURA YA NANE MAENDELEO YA KAZI MANYONI NA MWISHO WA KAZI YANGU. NA MENGINEYO](chapter_08.md) | [Contents](README.md) | [SURA YA KUMI KARANI KATIKA PAULING & CO. LTD KONGWA NA MAREJEO KATIKA BOMA DODOMA →](chapter_10.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772229
 
@@ -71,4 +70,4 @@ Nilipopata cheti changu nilisafiri mpaka Dodoma Labour Exchange. Nilipofika Dodo
 
 ---
 
-[← Chapter 8. Work in Manyoni and Its End](chapter_08.md) | [Contents](README.md) | [Chapter 10. Clerk at Pauling & Co. in Kongwa, and Return to Dodoma →](chapter_10.md)
+[← SURA YA NANE MAENDELEO YA KAZI MANYONI NA MWISHO WA KAZI YANGU. NA MENGINEYO](chapter_08.md) | [Contents](README.md) | [SURA YA KUMI KARANI KATIKA PAULING & CO. LTD KONGWA NA MAREJEO KATIKA BOMA DODOMA →](chapter_10.md)

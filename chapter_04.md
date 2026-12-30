@@ -1,6 +1,5 @@
 ---
 title: "SURA YA NNE KAZI YA UALIMU"
-title_in_english: "Chapter 4. Work as a Teacher"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 3. Initiation, Youth and Marriage](chapter_03.md) | [Contents](README.md) | [Chapter 5. Progress as a Teacher →](chapter_05.md)
+[← SURA YA TATU JANDO. MAMBO YA UJANA NA KUOA](chapter_03.md) | [Contents](README.md) | [SURA YA TANO MAENDELEO YA KAZI YA UALIMU →](chapter_05.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772219
 
@@ -51,4 +50,4 @@ Nilirudi kule Bihawana nikazidi kuendelea na mafundisho, baada ya kumaliza mafun
 
 ---
 
-[← Chapter 3. Initiation, Youth and Marriage](chapter_03.md) | [Contents](README.md) | [Chapter 5. Progress as a Teacher →](chapter_05.md)
+[← SURA YA TATU JANDO. MAMBO YA UJANA NA KUOA](chapter_03.md) | [Contents](README.md) | [SURA YA TANO MAENDELEO YA KAZI YA UALIMU →](chapter_05.md)

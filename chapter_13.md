@@ -1,6 +1,5 @@
 ---
 title: "SURA YA KUMI NA TATU MAJUTO HUJA NYUMA"
-title_in_english: "Chapter 13. Regrets Come Later"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 12. Work at the Native Treasury and What Came of It](chapter_12.md) | [Contents](README.md) | [Chapter 14. Work Away from Home, and Return to Dodoma →](chapter_14.md)
+[← SURA YA KUMI NA MBILI MAENDELEO YA KAZI YA HAZINA YA WENYEJI NA MATOKEO YAKE](chapter_12.md) | [Contents](README.md) | [SURA YA KUMI NA NNE KAZI UGENINI, NA KURUDI DODOMA →](chapter_14.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772237
 
@@ -39,4 +38,4 @@ Uchaguo wa moyo wangu ukawa nielekee kwanza pande za Boma la Kilosa. Hivyo nilio
 
 ---
 
-[← Chapter 12. Work at the Native Treasury and What Came of It](chapter_12.md) | [Contents](README.md) | [Chapter 14. Work Away from Home, and Return to Dodoma →](chapter_14.md)
+[← SURA YA KUMI NA MBILI MAENDELEO YA KAZI YA HAZINA YA WENYEJI NA MATOKEO YAKE](chapter_12.md) | [Contents](README.md) | [SURA YA KUMI NA NNE KAZI UGENINI, NA KURUDI DODOMA →](chapter_14.md)

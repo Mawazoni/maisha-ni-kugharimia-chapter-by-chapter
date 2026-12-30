@@ -1,6 +1,5 @@
 ---
 title: "ZINDUO"
-title_in_english: "Introduction by Mathieu Roy (Zinduo)"
 author: Mathieu Roy
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Front Matter and Table of Contents](front_matter.md) | [Contents](README.md) | [Foreword by Charles M. Mnyampala (Dibaji) →](dibaji.md)
+[← YALIYOMO](front_matter.md) | [Contents](README.md) | [DIBAJI →](dibaji.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772201
 
@@ -59,4 +58,4 @@ Barua-Pepe: mathieu.roy.eu@gmail.com
 
 ---
 
-[← Front Matter and Table of Contents](front_matter.md) | [Contents](README.md) | [Foreword by Charles M. Mnyampala (Dibaji) →](dibaji.md)
+[← YALIYOMO](front_matter.md) | [Contents](README.md) | [DIBAJI →](dibaji.md)

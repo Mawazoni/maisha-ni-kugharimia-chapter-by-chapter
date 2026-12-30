@@ -1,6 +1,5 @@
 ---
 title: "SURA YA SITA MAENDELEO YA KAZI YA UKARANI"
-title_in_english: "Chapter 6. Progress as a Clerk"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 5. Progress as a Teacher](chapter_05.md) | [Contents](README.md) | [Chapter 7. Tax Clerk and Other Progress →](chapter_07.md)
+[← SURA YA TANO MAENDELEO YA KAZI YA UALIMU](chapter_05.md) | [Contents](README.md) | [SURA YA SABA KARANI WA KODI NA MAENDELEO MENGINE →](chapter_07.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772223
 
@@ -43,4 +42,4 @@ Ahadi ya Bwana D. C. ilitimia kweli mnamo tarehe 24th December, 1941 nikabadilis
 
 ---
 
-[← Chapter 5. Progress as a Teacher](chapter_05.md) | [Contents](README.md) | [Chapter 7. Tax Clerk and Other Progress →](chapter_07.md)
+[← SURA YA TANO MAENDELEO YA KAZI YA UALIMU](chapter_05.md) | [Contents](README.md) | [SURA YA SABA KARANI WA KODI NA MAENDELEO MENGINE →](chapter_07.md)

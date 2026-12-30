@@ -1,6 +1,5 @@
 ---
 title: "SURA YA KUMI NA SABA KAZI YA ULIWALI MPANDA"
-title_in_english: "Chapter 17. Work as Liwali of Mpanda"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 16. Clerk in the Department of Agriculture, Dodoma](chapter_16.md) | [Contents](README.md) | [Chapter 18. Kadhi of Dar es Salaam →](chapter_18.md)
+[← SURA YA KUMI NA SITA KARANI KATIKA IDARA YA KILIMO DODOMA](chapter_16.md) | [Contents](README.md) | [SURA YA KUMI NA NANE KUWA KADHI WA DAR ES SALAAM →](chapter_18.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772245
 
@@ -45,4 +44,4 @@ Nilihama Mpanda tangu 16/5/1963 kuja Dar es Salaam nikawa Hakimu wa Temeke kisha
 
 ---
 
-[← Chapter 16. Clerk in the Department of Agriculture, Dodoma](chapter_16.md) | [Contents](README.md) | [Chapter 18. Kadhi of Dar es Salaam →](chapter_18.md)
+[← SURA YA KUMI NA SITA KARANI KATIKA IDARA YA KILIMO DODOMA](chapter_16.md) | [Contents](README.md) | [SURA YA KUMI NA NANE KUWA KADHI WA DAR ES SALAAM →](chapter_18.md)

@@ -1,6 +1,5 @@
 ---
 title: "SURA YA KUMI NA NANE KUWA KADHI WA DAR ES SALAAM"
-title_in_english: "Chapter 18. Kadhi of Dar es Salaam"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 17. Work as Liwali of Mpanda](chapter_17.md) | [Contents](README.md) | [Chapter 19. Clerk of the High Court →](chapter_19.md)
+[← SURA YA KUMI NA SABA KAZI YA ULIWALI MPANDA](chapter_17.md) | [Contents](README.md) | [SURA YA KUMI NA TISA KARII WA MAHAKAMA KUU →](chapter_19.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772247
 
@@ -37,4 +36,4 @@ Kwa vile mimi ni Rais wa Chama cha Usanifu wa Kiswahili na Ushairi Tanzania (UKU
 
 ---
 
-[← Chapter 17. Work as Liwali of Mpanda](chapter_17.md) | [Contents](README.md) | [Chapter 19. Clerk of the High Court →](chapter_19.md)
+[← SURA YA KUMI NA SABA KAZI YA ULIWALI MPANDA](chapter_17.md) | [Contents](README.md) | [SURA YA KUMI NA TISA KARII WA MAHAKAMA KUU →](chapter_19.md)

@@ -1,6 +1,5 @@
 ---
 title: "SURA YA KUMI NA MOJA KAZI YA KODI TENA NA MAENDELEO MENGI"
-title_in_english: "Chapter 11. Tax Work Again and Much Progress"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 10. Clerk at Pauling & Co. in Kongwa, and Return to Dodoma](chapter_10.md) | [Contents](README.md) | [Chapter 12. Work at the Native Treasury and What Came of It →](chapter_12.md)
+[← SURA YA KUMI KARANI KATIKA PAULING & CO. LTD KONGWA NA MAREJEO KATIKA BOMA DODOMA](chapter_10.md) | [Contents](README.md) | [SURA YA KUMI NA MBILI MAENDELEO YA KAZI YA HAZINA YA WENYEJI NA MATOKEO YAKE →](chapter_12.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772233
 
@@ -55,4 +54,4 @@ Fedha yangu ya P. F. nilipata pia baada kupata kwanza Certificate yangu. Basi ik
 
 ---
 
-[← Chapter 10. Clerk at Pauling & Co. in Kongwa, and Return to Dodoma](chapter_10.md) | [Contents](README.md) | [Chapter 12. Work at the Native Treasury and What Came of It →](chapter_12.md)
+[← SURA YA KUMI KARANI KATIKA PAULING & CO. LTD KONGWA NA MAREJEO KATIKA BOMA DODOMA](chapter_10.md) | [Contents](README.md) | [SURA YA KUMI NA MBILI MAENDELEO YA KAZI YA HAZINA YA WENYEJI NA MATOKEO YAKE →](chapter_12.md)

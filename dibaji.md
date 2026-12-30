@@ -1,6 +1,5 @@
 ---
 title: "DIBAJI"
-title_in_english: "Foreword by Charles M. Mnyampala (Dibaji)"
 author: Charles M. Mnyampala
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Introduction by Mathieu Roy (Zinduo)](zinduo.md) | [Contents](README.md) | [Introduction by the Author (Utangulizi) →](utangulizi.md)
+[← ZINDUO](zinduo.md) | [Contents](README.md) | [UTANGULIZI →](utangulizi.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772205
 
@@ -552,4 +551,4 @@ Charles M. MNYAMPALA (mtoto wa pili wa Hayati Mathias Mnyampala)
 
 ---
 
-[← Introduction by Mathieu Roy (Zinduo)](zinduo.md) | [Contents](README.md) | [Introduction by the Author (Utangulizi) →](utangulizi.md)
+[← ZINDUO](zinduo.md) | [Contents](README.md) | [UTANGULIZI →](utangulizi.md)

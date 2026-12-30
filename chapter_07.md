@@ -1,6 +1,5 @@
 ---
 title: "SURA YA SABA KARANI WA KODI NA MAENDELEO MENGINE"
-title_in_english: "Chapter 7. Tax Clerk and Other Progress"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 6. Progress as a Clerk](chapter_06.md) | [Contents](README.md) | [Chapter 8. Work in Manyoni and Its End →](chapter_08.md)
+[← SURA YA SITA MAENDELEO YA KAZI YA UKARANI](chapter_06.md) | [Contents](README.md) | [SURA YA NANE MAENDELEO YA KAZI MANYONI NA MWISHO WA KAZI YANGU. NA MENGINEYO →](chapter_08.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772225
 
@@ -61,4 +60,4 @@ Hivyo nilisafiri Manyoni. Sikumkuta Bwana H. H. MacLery alikuwa amekwenda Mpwapw
 
 ---
 
-[← Chapter 6. Progress as a Clerk](chapter_06.md) | [Contents](README.md) | [Chapter 8. Work in Manyoni and Its End →](chapter_08.md)
+[← SURA YA SITA MAENDELEO YA KAZI YA UKARANI](chapter_06.md) | [Contents](README.md) | [SURA YA NANE MAENDELEO YA KAZI MANYONI NA MWISHO WA KAZI YANGU. NA MENGINEYO →](chapter_08.md)

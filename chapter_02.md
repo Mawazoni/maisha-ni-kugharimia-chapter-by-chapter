@@ -1,6 +1,5 @@
 ---
 title: "SURA YA PILI KUHAMA NA MATOKEO YAKE"
-title_in_english: "Chapter 2. Moving Away and Its Consequences"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 1. My Childhood](chapter_01.md) | [Contents](README.md) | [Chapter 3. Initiation, Youth and Marriage →](chapter_03.md)
+[← SURA YA KWANZA UTOTO WANGU](chapter_01.md) | [Contents](README.md) | [SURA YA TATU JANDO. MAMBO YA UJANA NA KUOA →](chapter_03.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772213
 
@@ -51,4 +50,4 @@ Baada ya kupona sawasawa nikarudia tena kazi yangu ya kuchunga, ng’ombe na mbu
 
 ---
 
-[← Chapter 1. My Childhood](chapter_01.md) | [Contents](README.md) | [Chapter 3. Initiation, Youth and Marriage →](chapter_03.md)
+[← SURA YA KWANZA UTOTO WANGU](chapter_01.md) | [Contents](README.md) | [SURA YA TATU JANDO. MAMBO YA UJANA NA KUOA →](chapter_03.md)

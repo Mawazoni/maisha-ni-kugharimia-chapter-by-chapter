@@ -1,6 +1,5 @@
 ---
 title: "SURA YA NANE MAENDELEO YA KAZI MANYONI NA MWISHO WA KAZI YANGU. NA MENGINEYO"
-title_in_english: "Chapter 8. Work in Manyoni and Its End"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 7. Tax Clerk and Other Progress](chapter_07.md) | [Contents](README.md) | [Chapter 9. The Famine Store and the Tsetse Clearing →](chapter_09.md)
+[← SURA YA SABA KARANI WA KODI NA MAENDELEO MENGINE](chapter_07.md) | [Contents](README.md) | [SURA YA TISA MAKAO YA NYUMBANI – KAZI YA STOO NA NDOROBO →](chapter_09.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772227
 
@@ -57,4 +56,4 @@ Lakini mimi sikustahamili sana maana baada ya mafunzo ya pale offisini lazima kw
 
 ---
 
-[← Chapter 7. Tax Clerk and Other Progress](chapter_07.md) | [Contents](README.md) | [Chapter 9. The Famine Store and the Tsetse Clearing →](chapter_09.md)
+[← SURA YA SABA KARANI WA KODI NA MAENDELEO MENGINE](chapter_07.md) | [Contents](README.md) | [SURA YA TISA MAKAO YA NYUMBANI – KAZI YA STOO NA NDOROBO →](chapter_09.md)

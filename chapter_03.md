@@ -1,6 +1,5 @@
 ---
 title: "SURA YA TATU JANDO. MAMBO YA UJANA NA KUOA"
-title_in_english: "Chapter 3. Initiation, Youth and Marriage"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 2. Moving Away and Its Consequences](chapter_02.md) | [Contents](README.md) | [Chapter 4. Work as a Teacher →](chapter_04.md)
+[← SURA YA PILI KUHAMA NA MATOKEO YAKE](chapter_02.md) | [Contents](README.md) | [SURA YA NNE KAZI YA UALIMU →](chapter_04.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772217
 
@@ -47,4 +46,4 @@ Maendeleo yangu yalimfurahisha Mwalimu Damiani, tulipofika mwisho wa mwaka ule n
 
 ---
 
-[← Chapter 2. Moving Away and Its Consequences](chapter_02.md) | [Contents](README.md) | [Chapter 4. Work as a Teacher →](chapter_04.md)
+[← SURA YA PILI KUHAMA NA MATOKEO YAKE](chapter_02.md) | [Contents](README.md) | [SURA YA NNE KAZI YA UALIMU →](chapter_04.md)

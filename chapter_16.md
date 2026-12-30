@@ -1,6 +1,5 @@
 ---
 title: "SURA YA KUMI NA SITA KARANI KATIKA IDARA YA KILIMO DODOMA"
-title_in_english: "Chapter 16. Clerk in the Department of Agriculture, Dodoma"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 15. Clerk in the Water Development Department, Dodoma](chapter_15.md) | [Contents](README.md) | [Chapter 17. Work as Liwali of Mpanda →](chapter_17.md)
+[← SURA YA KUMI NA TANO KARANI KATIKA IDARA YA WATER DEVELOPMENT DODOMA](chapter_15.md) | [Contents](README.md) | [SURA YA KUMI NA SABA KAZI YA ULIWALI MPANDA →](chapter_17.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772243
 
@@ -43,4 +42,4 @@ Tangu hapo sijaacha tena mpaka leo hii.
 
 ---
 
-[← Chapter 15. Clerk in the Water Development Department, Dodoma](chapter_15.md) | [Contents](README.md) | [Chapter 17. Work as Liwali of Mpanda →](chapter_17.md)
+[← SURA YA KUMI NA TANO KARANI KATIKA IDARA YA WATER DEVELOPMENT DODOMA](chapter_15.md) | [Contents](README.md) | [SURA YA KUMI NA SABA KAZI YA ULIWALI MPANDA →](chapter_17.md)

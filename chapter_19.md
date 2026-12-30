@@ -1,6 +1,5 @@
 ---
 title: "SURA YA KUMI NA TISA KARII WA MAHAKAMA KUU"
-title_in_english: "Chapter 19. Clerk of the High Court"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 18. Kadhi of Dar es Salaam](chapter_18.md) | [Contents](README.md) | [Photographs and Certificates (Picha na Vyeti Vingine) →](photographs_and_certificates.md)
+[← SURA YA KUMI NA NANE KUWA KADHI WA DAR ES SALAAM](chapter_18.md) | [Contents](README.md) | [PICHA NA VYETI VINGINE →](photographs_and_certificates.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772249
 
@@ -53,4 +52,4 @@ Wakati niliposhika kazi hii nilikuwa nalipwa mshahara wa Shs 280/= kwa mwezi na 
 
 ---
 
-[← Chapter 18. Kadhi of Dar es Salaam](chapter_18.md) | [Contents](README.md) | [Photographs and Certificates (Picha na Vyeti Vingine) →](photographs_and_certificates.md)
+[← SURA YA KUMI NA NANE KUWA KADHI WA DAR ES SALAAM](chapter_18.md) | [Contents](README.md) | [PICHA NA VYETI VINGINE →](photographs_and_certificates.md)

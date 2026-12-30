@@ -1,6 +1,5 @@
 ---
 title: "SURA YA KWANZA UTOTO WANGU"
-title_in_english: "Chapter 1. My Childhood"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Introduction by the Author (Utangulizi)](utangulizi.md) | [Contents](README.md) | [Chapter 2. Moving Away and Its Consequences →](chapter_02.md)
+[← UTANGULIZI](utangulizi.md) | [Contents](README.md) | [SURA YA PILI KUHAMA NA MATOKEO YAKE →](chapter_02.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772211
 
@@ -49,4 +48,4 @@ Wakati ule nilikuwa nikisikia kuwa kuna wasomaji wengine huko upande wa kijiji c
 
 ---
 
-[← Introduction by the Author (Utangulizi)](utangulizi.md) | [Contents](README.md) | [Chapter 2. Moving Away and Its Consequences →](chapter_02.md)
+[← UTANGULIZI](utangulizi.md) | [Contents](README.md) | [SURA YA PILI KUHAMA NA MATOKEO YAKE →](chapter_02.md)

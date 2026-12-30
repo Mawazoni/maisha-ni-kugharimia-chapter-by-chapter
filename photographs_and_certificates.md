@@ -1,6 +1,5 @@
 ---
 title: "PICHA NA VYETI VINGINE"
-title_in_english: "Photographs and Certificates (Picha na Vyeti Vingine)"
 author: Mathias E. Mnyampala (1917-1969)
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -15,7 +14,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Chapter 19. Clerk of the High Court](chapter_19.md) | [Contents](README.md) | [History of the Edition and Bibliography →](history_and_bibliography.md)
+[← SURA YA KUMI NA TISA KARII WA MAHAKAMA KUU](chapter_19.md) | [Contents](README.md) | [History of the Edition and Bibliography →](history_and_bibliography.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772251
 
@@ -107,4 +106,4 @@ Picha 11 Nishani ya Jamhuri ya Muungano wa Tanzania (1994)
 
 ---
 
-[← Chapter 19. Clerk of the High Court](chapter_19.md) | [Contents](README.md) | [History of the Edition and Bibliography →](history_and_bibliography.md)
+[← SURA YA KUMI NA TISA KARII WA MAHAKAMA KUU](chapter_19.md) | [Contents](README.md) | [History of the Edition and Bibliography →](history_and_bibliography.md)

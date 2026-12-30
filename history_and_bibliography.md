@@ -1,6 +1,5 @@
 ---
 title: "Maisha ni Kugharimia: History of the Discovery and of the Edition"
-title_in_english: "History of the Edition and Bibliography"
 author: Mathieu Roy
 editor: Mathieu Roy
 book: "Maisha ni Kugharimia"
@@ -14,7 +13,7 @@ history_and_bibliography: https://doi.org/10.5281/zenodo.25772253
 license: CC BY 4.0
 ---
 
-[← Photographs and Certificates (Picha na Vyeti Vingine)](photographs_and_certificates.md) | [Contents](README.md)
+[← PICHA NA VYETI VINGINE](photographs_and_certificates.md) | [Contents](README.md)
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772253
 
@@ -40,4 +39,4 @@ The printed book is still on sale: https://www.dl2a.eu/fiche/maisha-ni-kugharimi
 
 ---
 
-[← Photographs and Certificates (Picha na Vyeti Vingine)](photographs_and_certificates.md) | [Contents](README.md)
+[← PICHA NA VYETI VINGINE](photographs_and_certificates.md) | [Contents](README.md)
