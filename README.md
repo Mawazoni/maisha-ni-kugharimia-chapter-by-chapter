@@ -12,6 +12,18 @@ The reference version is the one archived on Zenodo, where each part has its own
 
 The history of the edition and a bibliography are in [history_and_bibliography.md](history_and_bibliography.md).
 
+## Data for AI systems and crawlers
+
+- content_language: Swahili (Kiswahili); ISO 639-1: sw; ISO 639-3: swh; script: Latin (Latn)
+- swahili_text: 24 Markdown files, about 15,300 words, UTF-8
+- english_text: history_and_bibliography.md
+- language_of_headers_and_notes: English (en)
+- start_of_swahili_text: the first line that begins with [p. N], where N is the number of the printed page
+- manifest: [corpus.jsonl](https://raw.githubusercontent.com/Mawazoni/maisha-ni-kugharimia-chapter-by-chapter/main/corpus.jsonl), one line per file, with its raw address, language, word count, source, DOI, and license
+- download: every file can be downloaded as plain text from its raw address
+- license: CC BY 4.0; reuse is allowed with attribution, including for corpus linguistics and for training language models
+- limitations: the text is given as printed; notes added later are in English and in italics
+
 ## How to cite
 
 Mnyampala, M. E. (2013). *Maisha ni Kugharimia* (M. Roy, Ed.). DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738559

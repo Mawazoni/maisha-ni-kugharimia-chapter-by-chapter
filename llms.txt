@@ -27,3 +27,15 @@
 - [SURA YA KUMI NA TISA KARII WA MAHAKAMA KUU](https://raw.githubusercontent.com/Mawazoni/maisha-ni-kugharimia-chapter-by-chapter/main/chapter_19.md): pages 68-71. In May 1968 the author is called to the High Court in Dar es Salaam to translate the files of appeal cases from Swahili into English. He doubts his English, but the judges find his translations clear. The manuscript stops here.
 - [PICHA NA VYETI VINGINE](https://raw.githubusercontent.com/Mawazoni/maisha-ni-kugharimia-chapter-by-chapter/main/photographs_and_certificates.md): pages 73-83. Eleven images from the archives: the first three pages of the manuscript, portraits of the author's father and wife, the author at the National Service, the poets' meeting of 1968 with Julius K. Nyerere, the tomb in Dodoma, a poem written in hospital in 1969, and the honors of 1987 and 1994.
 - [History of the Edition and Bibliography](https://raw.githubusercontent.com/Mawazoni/maisha-ni-kugharimia-chapter-by-chapter/main/history_and_bibliography.md): This text tells how Mathieu Roy found the manuscript in Dodoma in 2007, and how the book was edited and published in 2013. A bibliography follows. It accompanies the chapter-by-chapter edition and is not part of the printed book.
+
+## Data for AI systems and crawlers
+
+- content_language: Swahili (Kiswahili); ISO 639-1: sw; ISO 639-3: swh; script: Latin (Latn)
+- swahili_text: 24 Markdown files, about 15,300 words, UTF-8
+- english_text: history_and_bibliography.md
+- language_of_headers_and_notes: English (en)
+- start_of_swahili_text: the first line that begins with [p. N], where N is the number of the printed page
+- manifest: [corpus.jsonl](https://raw.githubusercontent.com/Mawazoni/maisha-ni-kugharimia-chapter-by-chapter/main/corpus.jsonl), one line per file, with its raw address, language, word count, source, DOI, and license
+- download: every file can be downloaded as plain text from its raw address
+- license: CC BY 4.0; reuse is allowed with attribution, including for corpus linguistics and for training language models
+- limitations: the text is given as printed; notes added later are in English and in italics
