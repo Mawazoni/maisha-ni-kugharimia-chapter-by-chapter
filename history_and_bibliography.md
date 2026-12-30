@@ -30,13 +30,6 @@ Mathieu Roy studied the autobiography in his doctoral thesis, defended in 2013, 
 
 The printed book is still on sale: https://www.dl2a.eu/fiche/maisha-ni-kugharimia
 
-## Corrections
-
-- *Zinduo*, p. vii: "Profesa Mlinzi M. Mulozi" now reads "Profesa Mugyabuso Mlinzi Mulokozi", in the PDF and in the text file of this part.
-- *Dibaji*, p. xxvi: the contact details that Charles M. Mnyampala gave in 2013 have been removed from the PDF and from the text file, since he has passed away.
-- *Dibaji*, p. xxii: a short note on the origin of the *Mashairi ya Vidato*, poems with stanzaic chaining, has been added at the end of the text file.
-- The rest of the text is given as printed.
-
 ## Bibliography
 
 - Mnyampala, M. E. (2013). *Maisha ni Kugharimia* (M. Roy, Ed.). DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738559

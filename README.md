@@ -10,7 +10,7 @@ The reference version is the one archived on Zenodo, where each part has its own
 - Community *Chapter by Chapter*, with the PDF and the text of each part: https://zenodo.org/communities/maisha-ni-kugharimia-chapter-by-chapter
 - Description and inventory of the complete digital archives of Mathias E. Mnyampala: https://doi.org/10.5281/zenodo.25769668
 
-The history of the edition, the list of corrections and a bibliography are in [history_and_bibliography.md](history_and_bibliography.md).
+The history of the edition and a bibliography are in [history_and_bibliography.md](history_and_bibliography.md).
 
 ## How to cite
 
@@ -44,7 +44,7 @@ In the text, the mark [p. N] shows where printed page N begins. To cite a passag
 - [Chapter 18. Kadhi of Dar es Salaam](chapter_18.md), pp. 67-68 ([Zenodo](https://doi.org/10.5281/zenodo.25772247)). SURA YA KUMI NA NANE KUWA KADHI WA DAR ES SALAAM. On April 1, 1966, the author is posted to the kadhi's court of Ilala, which applies Islamic law to marriage, divorce and inheritance. He says that he is the first Christian to sit there. UKUTA, the association of poets of which he is president, bids him farewell before his return to Dodoma in October.
 - [Chapter 19. Clerk of the High Court](chapter_19.md), pp. 68-71 ([Zenodo](https://doi.org/10.5281/zenodo.25772249)). SURA YA KUMI NA TISA KARII WA MAHAKAMA KUU. In May 1968 the author is called to the High Court in Dar es Salaam to translate the files of appeal cases from Swahili into English. He doubts his English, but the judges find his translations clear. The manuscript stops here.
 - [Photographs and Certificates (Picha na Vyeti Vingine)](photographs_and_certificates.md), pp. 73-83 ([Zenodo](https://doi.org/10.5281/zenodo.25772251)). PICHA NA VYETI VINGINE. Eleven images from the archives: the first three pages of the manuscript, portraits of the author's father and wife, the author at the National Service, the poets' meeting of 1968 with Julius K. Nyerere, the tomb in Dodoma, a poem written in hospital in 1969, and the honors of 1987 and 1994.
-- [History of the Edition and Bibliography](history_and_bibliography.md) ([Zenodo](https://doi.org/10.5281/zenodo.25772253)). This text tells how Mathieu Roy found the manuscript in Dodoma in 2007, and how the book was edited and published in 2013. A list of corrections and a bibliography follow. It accompanies the chapter-by-chapter edition and is not part of the printed book.
+- [History of the Edition and Bibliography](history_and_bibliography.md) ([Zenodo](https://doi.org/10.5281/zenodo.25772253)). This text tells how Mathieu Roy found the manuscript in Dodoma in 2007, and how the book was edited and published in 2013. A bibliography follows. It accompanies the chapter-by-chapter edition and is not part of the printed book.
 
 ## License
 

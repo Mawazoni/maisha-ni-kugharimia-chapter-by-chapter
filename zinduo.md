@@ -19,7 +19,7 @@ license: CC BY 4.0
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772201
 
-Text of pages vii to x of *Maisha ni Kugharimia*, by Mathias E. Mnyampala, edited by Mathieu Roy. The mark [p. N] shows where printed page N begins. The text is given as printed, with one correction, the name of Professor Mugyabuso Mlinzi Mulokozi, on page vii. The printed book is still on sale: https://www.dl2a.eu/fiche/maisha-ni-kugharimia. To cite a passage, cite the book with its page: Mnyampala, M. E. (2013). *Maisha ni Kugharimia* (M. Roy, Ed.). DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738559
+Text of pages vii to x of *Maisha ni Kugharimia*, by Mathias E. Mnyampala, edited by Mathieu Roy. The mark [p. N] shows where printed page N begins. The printed book is still on sale: https://www.dl2a.eu/fiche/maisha-ni-kugharimia. To cite a passage, cite the book with its page: Mnyampala, M. E. (2013). *Maisha ni Kugharimia* (M. Roy, Ed.). DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738559
 
 [p. vii]
 
@@ -55,7 +55,7 @@ Paris, UFARANSA
 
 Barua-Pepe: mathieu.roy.eu@gmail.com
 
-[^a]: Correction to the edition of 2013, p. vii. The printed book has "Profesa Mlinzi M. Mulozi".
+[^a]: In the printed book: "Profesa Mlinzi M. Mulozi".
 
 ---
 

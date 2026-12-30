@@ -19,7 +19,7 @@ license: CC BY 4.0
 
 PDF and archived text on Zenodo: https://doi.org/10.5281/zenodo.25772205
 
-Text of pages xi to xxvi of *Maisha ni Kugharimia*, by Mathias E. Mnyampala, edited by Mathieu Roy. The mark [p. N] shows where printed page N begins. The text is given as printed, except the contact details of Charles M. Mnyampala, removed from page xxvi. The printed book is still on sale: https://www.dl2a.eu/fiche/maisha-ni-kugharimia. To cite a passage, cite the book with its page: Mnyampala, M. E. (2013). *Maisha ni Kugharimia* (M. Roy, Ed.). DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738559
+Text of pages xi to xxvi of *Maisha ni Kugharimia*, by Mathias E. Mnyampala, edited by Mathieu Roy. The mark [p. N] shows where printed page N begins. The printed book is still on sale: https://www.dl2a.eu/fiche/maisha-ni-kugharimia. To cite a passage, cite the book with its page: Mnyampala, M. E. (2013). *Maisha ni Kugharimia* (M. Roy, Ed.). DL2A Buluu Publishing. https://doi.org/10.5281/zenodo.19738559
 
 [p. xi]
 
