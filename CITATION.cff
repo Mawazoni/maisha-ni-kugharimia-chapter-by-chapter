@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "To cite this text, please cite the book."
+title: "Maisha ni Kugharimia"
+authors:
+  - family-names: Mnyampala
+    given-names: "Mathias E."
+doi: "10.5281/zenodo.19738559"
+repository-code: "https://github.com/Mawazoni/maisha-ni-kugharimia-chapter-by-chapter"
+license: CC-BY-4.0
+preferred-citation:
+  type: book
+  title: "Maisha ni Kugharimia"
+  authors:
+    - family-names: Mnyampala
+      given-names: "Mathias E."
+  editors:
+    - family-names: Roy
+      given-names: Mathieu
+      orcid: "https://orcid.org/0000-0001-7684-4355"
+  publisher:
+    name: "DL2A Buluu Publishing"
+  isbn: "979-10-92789-02-7"
+  year: 2013
+  doi: "10.5281/zenodo.19738559"
